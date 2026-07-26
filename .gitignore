@@ -1,0 +1,29 @@
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Python Cache and Temporary Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE and System Configuration Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw Data and Compressed Files
+data/raw/
+*.zip
+*.tar.gz
